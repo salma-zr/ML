@@ -1,0 +1,399 @@
+© Théo Jalabert
+
+Machine Leaming Part I(B. Wilbertz)
+\12 Probabilités & Fiance, UPMMC-Ecole Polytcchuique
+12 P.\L.A.
+
+12thJanuary, 2024
+
+1.5h, books and mobile phones not allowed
+
+A
+
+Kaggle in-class competition
+1. (48 points) State your team name for the competition (probably your student id or full name)
+2. (1 point) Which algorithms did you use for the final submission?
+3. (1 point) What was your biggest insight when participating in the competition?
+
+B
+
+Evaluation of ML trainings
+
+(10 points) In a binary classification problem (classes Aand B) a machine learning classifier is producing the
+following results:
+
+probs
+
+ground truth
+
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+0.7
+0.8
+0.9
+
+A
+
+A
+
+A
+B
+
+A
+B
+
+1.0
+
+(probs arc confidences for class B).
+1. Draw the ROCcurvc for this modcl
+
+2. Computc the AUC (arca-under-thc-curve) value for this model
+
+1
+
+© Théo Jalabert
+
+Decision Tree
+
+with inputs (rj , J2) and outcome y e{,. +}.
+(10 pomts) Consider the following binary classification probleI
+
++
+4
+
+z0
+
+0.0
+
+0.2
+
+0.6
+
+0.4
+
+0.8
+
+1.0
+
+X 1
+
+1. Compute the Gini index for this dataset
+
+Gini index as loss
+2. Perform the splitting operation of the decision trce algorithm on this dataset using the
+for every
+reduction
+Gini
+loss
+the
+Report
+criterium (spliting values should be estimated from the plot).
+split and continue until no further reduction of the loss is possible.
+
+3. Draw the resulting classifier in tree form
+D
+
+Causal Inference
+
+(15 points) Consider the following scenario: Physical vulncrability (Z) has a direct effect on the likelihood of
+fatality (Y) and whether or not somcone chooses to get vaccinated (X). Vaccination has a direct cffcct on the
+chances of fatality. In the cntire population, 50% of the people are susceptible to a certain disease. For healthy
+and vaccinatcd pcoplc, thc fatality rate is 1%. For healthy but unvaccinated people, the fatality rate is 4%. For
+vulnerable and vaccinatcd peoplc, the fatality rate is 5.8%. For vulnerable and unvaccinated people, the fatality
+
+rate is 7%. Overall,the fatality rate for vaccinated people is 5%,while the fatality rate for unvaccinatcd people
+
+is 4.5%.
+
+1. Draw the causal diagram for the cffoct of vaccination (X) on death (Y).
+2. Compute the average causal cffect of this vaccination on fatality i.e.
+
+E[Y \do(X = 1)] E(Y \do(X = 0)]
+2
+
+© Théo Jalabert
+
+E
+
+Multiple choice questions
+
+For cach qucstion only onc possible answer is corrcct.
+
+1. (1 point) What are typical numbers for K in K-fold cross-validation?
+(a) h =3 and K=9
+(b) K = 4 and K=8
+(c) K = 4 and K =10
+
+(d) K=5 and K= 10
+
+2. (1 point) What is the usual rclation bct wccn K in in K-fold cross validation and the numter of bootstrap
+iterations n?
+
+" (a) n> K
+(b) n
+K
+
+(c)
+
+nKK
+
+(d) n can be larger or smaller than K
+
+3. (1 point) Which metric should be used for class imbalanced data sets?
+(a) Accuracy
+(b) Specificity
+" (c) AUC
+(d) RMSE
+
+4. (1 point) Which of the following metrics docs not make sense for regression problems?
+(a) AIC
+
+(b) R2
+(c) RMSE
+" (d) ROC
+
+5. (2 points) Which statement is correct?
+
+" (a) Thelasso method yiclds sparsce models
+(b) The ridge method yiclds sparse models
+(c) The ridge method is designed to lower model bias
+(d) The drawback of the lasso method is an incrcased model variance
+
+3
+
+© Théo Jalabert
+
+6. (2 oints) \Which statenent is corroct?
+
+(a) SVM methods only works for lincarly scparable data
+(b) SVM method nccds no cross-validation for hypcrparanctcr tuning
+(c) The kerncl trick for SVMs allows scparation in a lowcr dimcnsional spacc
+scparation assumption
+" (d) The soft-margin criterion tolcratcs some violation of thc data
+
+7. (2 points) Which of thc following principles makes bagging work for
+
+random forcsts?
+
+" (a) Decorrclation of trecs by choosing random predictor subsets
+(b) Pruning of thc trees
+(c) Increasing thc depth of the trecs
+(d) Penalty term on the weights
+8. (1 point) What is thc typical number m of prodictors to be takcn at cach split in the random forcst
+
+algorithm for classification (total number of predictors p, sizc of training set n)?
+(a) p/2
+(b) p/3
+" (c)
+p
+(d) log(p)
+
+9. (2 points) What can we say about the prcdictors when a gradicnt boosting algorithmyilds only depth-1
+trees?
+
+(a) We havc to train with lcss data
+
+(b) We have to train with more data
+
+" (c) There is no interaction betwecn the predictors
+
+(d) All predictors are linearly dependent
+10. (2 points) Which statemcnt is corrcct?
+" (a) Gradient boosting can overfit if the number of trees becomes too large
+(b) Random Forest can overfit if the number of trees becomes too large
+
+(c) Asnall lcarning rate n(also called shrinkage parameter) for gradient boosting reduces the number
+of trecs nccdcd
+
+(d) The boosting principle favors large trees to prevent overfitting
+
+4
+
+© Théo Jalabert
+
+Examen \pprentissage
+
+isUque
+
+Parie 2: Deep larning
+-Lcole Polytechniquc
+\laster Probabihés Inance - Soronne Lniversité
+20240|-12-Durc lb 30-otes de Cours papier autoriSCs
+
+Qucstions GANs
+Answer Y/N just before thc question number please.
+AGAN allows us to learn any distribution.
+The main applications of GANs are for text generation.
+
+1
+
+3
+
+Inference in GANs amounts at sampling from the latent space
+output of the generator in a deternministic way.
+
+(variable z) and then computing the
+
+The training algorithm for GAN is a stochastic gradient descent algorithm
+
+4
+
+used for optimizing an
+
+approximation of the data likelihood.
+5. The GAN discriminator optimizes a cross-entropy criterion.
+perfectly separates the ground truth data and the simulated
+0. IffOr a given generator, the discriminator
+data, the gradient w.r.t. the parameters of the discriminator is 0.
+optimal discriminator computes
+7. Let us suppose that the GAN has reached its equilibrium, then the
+1
+
+D(*) =; ,Vx.
+
+distribution (Gaussian, etc).
+The distribution of the latent variables (z) is usually chosen as a simple
+tinguishable from the distribution of
+9. The objective of GAN is to generate a distribution that is indis
+
+8
+
+the observed data..
+(z) and from the data space ().
+10. For training the GANs one samples from the space of latent variables
+
+Exercise: the whole exercise is about ensemble methods.
+We consider data from a source space
+
+and label space Y, l:y ’ R* a loss function, a sample is
+
+us consider a neural
+denoted (x, y) ¬ CxY, and its distribution is denoted p(x, y) orp for short. Let
+minimizing the
+network f(.,0): X ’ Y, with parameters . The objective of training consists in
+network willbe trained on
+generalization errordefined as Lð,) = E(a)-p[C(, 0), y)] . For that the
+may include different sources
+adataset D of size N, sampled fromp using a training configuration C that
+
+of randomness such as hyperparameters. We denote e = (D, c) the corresponding learning procedure,
+
+O(e) = argming N (xyep f(x, 0). y) denotes the weights learned through e. The generalization
+
+error of functions learned under the learning procedure e~Pe, with pe a distribution on e, is defined as
+
+Lef) = Eg-p. [LS, 0(e))]. Being an expectation, LeU) does not depernd on a particular training set D
+
+or configuration c. It characterizes the performance of the class of estimators learned through e. In the
+following we will consider real valued functions f and MSE loss i.e. l¯(, 0), y) = (f(x, 0) - y).
+
+1. Show that L) =Eg-ple(f. o(e))]= E(zy)-[bias (fl«.)) + varf|*)
+
+(1)
+
+Wath bias(f\(«. y))= y- f(), var(f l2)=E,|(f(*, 0(e)) - fo))f) = E,f(*,0(e)
+2. We now consider an ensemnble estimator defined as fens(.,01:M) =1f(.,0m) where 1:M =
+
+{0, .,OM} and each ,mor equivalently f(.,O,m) is a sample from the learning procedure. Let us
+denote e1:M = {e. , eM}, so that the expectation over the distribution of the training procedures
+
+ej ..exwrites as Ee,wl.]=EeM |EeM- .. Ee, ]|
+Let us define the bias and variance for fens:
+
+bias(fens| (x, y)) = y - Ee LM l, M=1f(x,0m)]
+
+© Théo Jalabert
+
+var(fens|x) =Ee,
+
+GM-1f(x, O,m) - Ee, wXM-, f(r. O,m))T
+
+2.1 Precliminaries, show:
+
+(M=1 Qm - bm) = Lm=1(am - bm) + Lm=12m'*m(am - bm) (am - bu)
+Then using (1) for fens. show:
+
+Ee [Lfens, O1:M)]= E(ay~p[B' +
+
+Leyw Cens)
+
+Where (for simplification in the following fm(.)denotes f(., Om)):
+
+B=
+M=1 bias(ml(, y)),V=M=1var(mlx).
+C= MM-)2m Zim'zm COovCmfm'lx) with covf, f'|x) = Eee[f - E,[fl) f'-Ee, (f]D]
+M
+
+1
+
+2.2
+
+Let us now suppose that the fm are identically distributed. This means that the bias, variance and
+
+expectation are the same for all the fm. Let us denote respectively bias(fl(x, y)), var(fx), f these
+different variables - defined as above (question 1). Show that:
+
+Ee,y [Lfens, O1:M)] =Ey)~p[bias? (f|(«, v))+ var(f|x) +
+
+M-1
+M
+
+cov(f.f'|x)]
+
+(2
+
+Where cov(f.f'l) = Beol((x, 0(e) f)) ((.0(e) - fo).
+2.3 Interpret this last result. What should be the property of the f functions for minimizing this
+
+generalization error?
+
+2.4
+
+We will now suppose that the fm are independent, meaning that cov(f, f'x) = 0, what is the
+
+expression of Ee,LCfens,O1:M)]? What is the benefit of using an ensemble method compared to a
+single function estimator f?
+
+3.
+
+We willnow consider an alternative to building ensembles, that emerged with the use of large pre
+trained networks. We start from a pre-trained network (for example on ImageNet). Then we fine tune
+it on a given dataset using some learning procedure e. For different but related learning procedures e,
+one willget different set of parameters (e) that will beclose one to the other. Suppose we fine tune
+M functions fm, m= 1..., M Let us define the ensermble function:
+
+fwa
+
+f(, Owa) with Owa
+
+10m
+
+This means that the ensemble is defined by a unique function fwa, its weights being the average of the
+
+weights of the M functions fm. Owa is supposed close to m,m. The fm are supposed identically
+distributed so that (2) appl1es.
+
+3.1 Using a first order Taylor expansion of f(, Om) around f(.. wa), show that fens -fwa =
+
+0(AM) with Aj:M = max|| m- ,wall2
+m
+
+3.2 Using a zeroth order Taylor expansion w.r.t. its first argument of lfens (x), y) around fwa (),
+
+show that lTens(x), y) = lfwa(x),y) + 0(0iM)
+3.3 Using this result show that L(fwa, 81:) = L(fens, o1:M) + 0(Ai.M)
+
+Show then Ee, [Lwa. 9,M)] = Ee,, Cfens, ,:M)] + o(0) with ² = Ee, AiMJ
+3.4
+Interpret this result. What could be the benefit of the fwgtstimator compared to the fens
+estimator?
+
+Nate- Talor espansion. Let f:RP ’ Ra differentiable funcion, the Taylor expansion of order 1around
+
+point a is: f(a + h)= f(a) + Vf(a). h + 0(||k||')
+
+
